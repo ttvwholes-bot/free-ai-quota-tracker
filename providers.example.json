@@ -1,0 +1,8 @@
+{
+  "providers": {
+    "groq":       {"daily_limit": 100, "reset_utc": "00:00"},
+    "openrouter": {"daily_limit": 50,  "reset_utc": "00:00"},
+    "gemini":     {"daily_limit": 500, "reset_utc": "08:00"}
+  },
+  "short_cooldown_max_seconds": 3600
+}
