@@ -1,8 +1,10 @@
 # free-ai-quota-tracker
 
+Made by [Pixel Agent Office](https://pixel-agent-office.pages.dev): pixel art offices and live dashboards for AI agents and bots.
+
 Keeps count of your daily calls to free AI API tiers (Groq, OpenRouter, Gemini and others) and tells your router which provider still has calls left, so you stop burning requests on providers that are already out.
 
-> **Support this project:** if it saves you time, [buy me a coffee on Ko-fi](https://ko-fi.com/wholescode). Need a custom bot, data logger or dashboard? [Hire me on Fiverr](https://www.fiverr.com/wholescode/build-a-live-pixel-art-office-dashboard-for-your-ai-agents-or-bots).
+> **Support this project:** if it saves you time, [buy me a coffee on Ko-fi](https://ko-fi.com/wholescode). Need a custom bot, data logger or dashboard? See [our website](https://pixel-agent-office.pages.dev) or [hire me on Fiverr](https://www.fiverr.com/wholescode/build-a-live-pixel-art-office-dashboard-for-your-ai-agents-or-bots).
 
 - Python 3.8+, standard library only. No installs, no keys, no network calls.
 - One JSON state file, written atomically. Safe across threads, and across processes on Linux (file lock).
